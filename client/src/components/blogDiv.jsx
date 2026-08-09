@@ -16,9 +16,9 @@ export default function DivBlog(content) {
     }
     return (
 
-        <div className="card bg-red-400 p-4  shadow-xl">
+        <div className="flex flex-col rounded-xl bg-red-400 shadow-xl">
             <figure><Download cssClasses={'max-h-32 w-full'} imagePath={blog.imgUrl} /></figure>
-                  <div className="card-body ">
+                  <div className="card-body">
                       <h1 className="card-title py-2"><strong>Title:</strong> {blog.name}</h1>
                       <div className="py-2" ><strong>Description:</strong> {blog.description}</div>
                       <div className="card-actions py-2 justify-start">

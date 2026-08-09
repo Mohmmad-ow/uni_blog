@@ -21,20 +21,20 @@ export default function Navbar() {
   const { user, loading, dispatch, error } = useFetchUser();
 
   return (
-    <div className="navbar lg:px-24 bg-hue-main">
+    <div className="navbar lg:px-24 shadow-xl">
       <div className=" navbar-start">
         <a href="/" className="btn btn-ghost text-xl">
-          <img src={logo} alt="Logo" />
+          <p className="flex  flex-row"><p className="text-red-600 font-mono">Babi</p><p className="text-black">.</p><p className="text-blue-600 font-serif">Log</p></p>
         </a>
       </div>
       <div className="navbar-center">
-        <a href="/blogs/all" className="btn glass">
+        <a href="/blogs/all" className="btn glass text-black">
           Explore Blogs
         </a>
       </div>
       {user&&user.profileId ? (
         <div className="navbar-end gap-2">
-            <h5><strong>{user.fullName}</strong></h5>
+            <h5 className="text-black"><strong>{user.fullName}</strong></h5>
           <div className="dropdown dropdown-end">
             <div
               tabIndex={0}

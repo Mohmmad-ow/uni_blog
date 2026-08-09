@@ -40,6 +40,6 @@ export default function Download({imagePath}) {
         
 
   return (
-        <img  src={imageSrc} alt="" />
+        <img className="h-full" src={imageSrc} alt="" />
   )
 }
