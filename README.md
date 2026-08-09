@@ -4,8 +4,7 @@ A full-stack university blog platform built for educational purposes. Users can 
 
 ## Showcase
 
-> [!NOTE]
-> A demonstration video will be uploaded here once the project is committed and pushed to GitHub.
+https://github.com/user-attachments/assets/5d34e9e9-486a-419e-8265-101eea71783e
 
 <!-- 
   📹 SHOWCASE VIDEO
@@ -14,9 +13,6 @@ A full-stack university blog platform built for educational purposes. Users can 
   and add the link or embed it below. Replace the placeholder text with your 
   video link or markdown embed (e.g. [Watch the demo](your-video-url)).
 -->
-
-**Video coming soon.**
-
 ---
 
 ## Table of Contents
